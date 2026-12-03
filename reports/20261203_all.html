@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[2026.12.03] 전체 시장 마감 써머리</title>
+    <meta property="og:title" content="[2026.12.03] 전체 시장 마감 써머리">
+    <meta property="og:description" content="KOSPI 5,518.27 (+3.17%) · KOSDAQ 756.13 (+3.27%) · 거래대금 합계 24.6조원">
+    <meta property="og:url" content="https://inandout-kr.github.io/market-summary/reports/20261203_all.html">
+    <meta property="og:type" content="article">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #ffffff;
+            color: #1f2937;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .layout { max-width: 1200px; margin: 0 auto; }
+        header {
+            text-align: center;
+            padding: 20px 0 16px;
+            margin-bottom: 20px;
+        }
+        header h1 { color: #111827; font-size: 1.6rem; letter-spacing: -0.02em; margin-bottom: 8px; }
+        header .timestamp { color: #6b7280; font-size: 0.9rem; }
+        header .timestamp a { color: #2563eb; text-decoration: none; }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .hero-card {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 14px 16px;
+            text-align: center;
+        }
+        .hero-label { color: #6b7280; font-size: 0.82rem; margin-bottom: 4px; }
+        .hero-value { color: #111827; font-size: 1.4rem; font-weight: 700; }
+        .hero-pct { font-size: 0.95rem; font-weight: 600; }
+        .content-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+        .toc-mobile {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 18px;
+        }
+        .toc-mobile summary { cursor: pointer; font-weight: 600; color: #111827; }
+        .toc-mobile a, .toc-side a {
+            display: block;
+            color: #374151;
+            text-decoration: none;
+            font-size: 0.88rem;
+            padding: 5px 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .toc-mobile a:hover, .toc-side a:hover { color: #2563eb; }
+        .toc-side { display: none; }
+        .summary-section {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 18px;
+            scroll-margin-top: 16px;
+        }
+        .summary-section h2 {
+            color: #111827;
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #d1d5db;
+        }
+        .ai-content {
+            font-size: 0.9rem;
+            color: #374151;
+            line-height: 1.8;
+            white-space: pre-line;
+            word-break: break-word;
+        }
+        .ai-content a { color: #2563eb; text-decoration: none; word-break: break-all; }
+        #cusdis_thread iframe { min-height: 700px !important; width: 100%; }
+        .pair-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
+        .fab {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: #111827;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            text-decoration: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+        }
+        footer {
+            text-align: center;
+            padding: 16px 0;
+            color: #6b7280;
+            font-size: 0.85rem;
+            border-top: 1px solid #e5e7eb;
+            margin-top: 8px;
+        }
+        @media (min-width: 1000px) {
+            .content-grid { grid-template-columns: minmax(0, 1fr) 240px; }
+            .toc-mobile { display: none; }
+            .toc-side {
+                display: block;
+            }
+            .toc-side .toc-inner {
+                position: sticky;
+                top: 20px;
+                background: #f9fafb;
+                border: 1px solid #e5e7eb;
+                border-radius: 8px;
+                padding: 14px 16px;
+            }
+            .toc-side .toc-title { font-weight: 600; color: #111827; margin-bottom: 8px; font-size: 0.9rem; }
+            .pair-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
+            #cusdis_thread iframe { min-height: 1100px !important; }
+        }
+    </style>
+</head>
+<body>
+    <div style="max-width:1200px;margin:0 auto;padding:4px 0 0;border-bottom:2px solid #111827"><a href="../index.html" style="display:inline-block;padding:8px 20px;border-radius:8px 8px 0 0;text-decoration:none;font-weight:600;font-size:0.95rem;background:#111827;color:#ffffff;">🇰🇷 국장 써머리</a><a href="../us/index.html" style="display:inline-block;padding:8px 20px;border-radius:8px 8px 0 0;text-decoration:none;font-weight:600;font-size:0.95rem;background:#f3f4f6;color:#374151;border:1px solid #e5e7eb;border-bottom:none;">🇺🇸 미국장 리포트</a></div>
+    <div class="layout">
+        <header>
+            <h1>📊 [2026.12.03] Daily Market Brief</h1>
+            <div class="timestamp">시장: ALL &middot; 2026-12-03 15:53 생성 &middot; <a href="../index.html">아카이브</a></div>
+        </header>
+
+        <div class="hero-grid">
+            <div class="hero-card">
+                <div class="hero-label">KOSPI</div>
+                <div class="hero-value">5,518.27</div>
+                <div class="hero-pct" style="color:#16a34a">+3.17%</div>
+            </div>
+            <div class="hero-card">
+                <div class="hero-label">KOSDAQ</div>
+                <div class="hero-value">756.13</div>
+                <div class="hero-pct" style="color:#16a34a">+3.27%</div>
+            </div>
+            <div class="hero-card">
+                <div class="hero-label">거래대금 합계</div>
+                <div class="hero-value">24.6조원</div>
+                <div class="hero-pct" style="color:#6b7280">오늘</div>
+            </div>
+        </div>
+
+        <details class="toc-mobile">
+            <summary>목차</summary>
+            <div style="margin-top:8px">
+                <a href="#sec-0">1️⃣ 지수 현황</a>
+                <a href="#sec-1">2️⃣ 마켓 코멘트</a>
+                <a href="#sec-2">🏛️ 시장별 거래대금 (오늘)</a>
+                <a href="#sec-3">📅 최근 5일 거래대금</a>
+                <a href="#sec-4">3️⃣ 주요 상승 종목 (Top 10)</a>
+                <a href="#sec-5">4️⃣ 주요 하락 종목 (Worst 10)</a>
+                <a href="#sec-6">5️⃣ 지수 기여도 Top 5</a>
+                <a href="#sec-7">6️⃣ 업종 &amp; 테마</a>
+                <a href="#sec-8">7️⃣ Key News &amp; 공시</a>
+                <a href="#sec-9">8️⃣ 텔레그램 채널 핵심 인사이트</a>
+                <a href="#comments">💬 댓글</a>
+            </div>
+        </details>
+
+        <div class="content-grid">
+            <main>
+            <div class="summary-section" id="sec-0">
+                <h2>1️⃣ 지수 현황</h2>
+                <div class="ai-content">KOSPI 5,518.27 (+169.41, <span style="color:#16a34a;font-weight:600">+3.17%</span>) 거래대금 17.9조원
+KOSDAQ 756.13 (+23.93, <span style="color:#16a34a;font-weight:600">+3.27%</span>) 거래대금 6.7조원
+원·달러 환율 1,321.50원 (-6.00, <span style="color:#dc2626;font-weight:600">-0.45%</span>) (텔레그램: 전인구경제연구소 주식공유방)
+
+수급: 외국인·기관 동반 순매수로 코스피 6거래일 연속 상승 (뉴스1 장중시황). 외국인은 코스피에서 5거래일 연속 순매수, 장중 기준 누적 약 6조2,000억원 (EBN, 삼성전기 특징주 기사 인용).
+※ 투자자별 당일 순매수 확정 금액은 수집 데이터 내 미확인
+
+시장 성격: 반도체 대형주 주도 강세 + 전력·양자보안 테마 동반 순환매</div>
+            </div>
+            <div class="summary-section" id="sec-1">
+                <h2>2️⃣ 마켓 코멘트</h2>
+                <div class="ai-content">외국인·기관 쌍끌이 매수에 코스피가 3%대 급등하며 5,500선을 탈환. 6거래일 연속 상승은 지난 6월 이후 처음 (텔레그램: 시황맨의 주식이야기). 삼성전자 20만원·SK하이닉스 강세 등 반도체가 지수를 끌었고, 전력기기·양자보안·광통신 등 중소형 테마도 폭넓게 동반 상승하는 체력 좋은 장세.
+
+내일 주목 포인트:
+- 엔비디아 관련 미 법무부 소환장·청문회 노이즈 지속 여부 (텔레그램: 시황맨의 주식이야기)
+- KRICS 업종지수 재편에 따른 패시브 리밸런싱 수급 — IT 대형주 매수/2차전지 매도 압력 (이코노빌)</div>
+            </div>
+            <div class="summary-section" id="sec-2">
+                <h2>🏛️ 시장별 거래대금 (오늘)</h2>
+                <div class="ai-content">코스피 17.9조원 (72.8%)
+코스닥 6.7조원 (27.2%)
+합계 24.6조원
+※ KRX 공식 기준</div>
+            </div>
+            <div class="summary-section" id="sec-3">
+                <h2>📅 최근 5일 거래대금</h2>
+                <div class="ai-content">12.03 코스피 17.9조 / 코스닥 6.7조 / 합계 24.6조 ◀️ 오늘
+※ 과거 4거래일 거래대금 데이터 미제공으로 당일만 표기. 추이 코멘트 생략</div>
+            </div>
+            <div class="pair-grid">
+            <div class="summary-section" id="sec-4">
+                <h2>3️⃣ 주요 상승 종목 (Top 10)</h2>
+                <div class="ai-content">퀀텀레일 | <span style="color:#16a34a;font-weight:600">+30.00%</span> | 338원
+로봇·양자보안주 거래 활발 속 전일에 이어 상한가. 개별 재료 기사 확인 안 됨, 양자·로봇 테마 연동 (광주매일신문)
+
+와이즈버즈 | <span style="color:#16a34a;font-weight:600">+30.00%</span> | 5,590원
+권면총액 335억원 잔여 CB를 약 360억원에 만기 전 전액 취득·소각, 오버행 리스크 해소 (이데일리). 당일 그로쓰리서치 주관 콥데이 진행 (텔레그램: 그로쓰리서치). 단, 투자경고종목 지정으로 추가 상승 시 매매거래 정지 가능 (뉴스티앤티 공시 정리)
+
+에이엘로봇 | <span style="color:#16a34a;font-weight:600">+29.99%</span> | 15,820원
+전일 29.96% 급등에 이은 연속 상한가. 로봇 테마 주도주 역할 (광주매일신문, 텔레그램: AWAKE 로봇 테마)
+
+메타바이오메드 | <span style="color:#16a34a;font-weight:600">+29.96%</span> | 4,620원
+지투지바이오가 주당 4,500원에 지분 인수(M&amp;A) 발표, &quot;핵심 원료 가격 결정권 확보&quot; 언급 (이데일리, 중기이코노미)
+
+케이씨에스 | <span style="color:#16a34a;font-weight:600">+29.96%</span> | 13,880원
+한화시스템 국방 초거대 AI 지휘통제체계 수주 관련 SI 테마 공동 참여사로 부각 (와이드데일리) + 양자기술 테마 강세 (텔레그램: 김찰저의 관심과 생각 저장소)
+
+아이씨티케이 | <span style="color:#16a34a;font-weight:600">+29.96%</span> | 36,000원
+VIA PUF·양자내성암호 보안칩 기술력 부각, 보안주 동반 상한가 (와이드데일리, 텔레그램: AWAKE)
+
+랩지노믹스 | <span style="color:#16a34a;font-weight:600">+29.95%</span> | 2,885원
+진단키트 유럽 기술이전 (뉴시스) + 11/30 관리종목 해제 공시 (광주매일신문) + 의료AI 테마 동반 강세 (와이드데일리)
+
+프롬바이오 | <span style="color:#16a34a;font-weight:600">+29.95%</span> | 2,135원
+12/1에 이어 재차 상한가. 확인되는 개별 재료 없음, 수급 요인 추정 (광주매일신문)
+
+오르비텍 | <span style="color:#16a34a;font-weight:600">+29.94%</span> | 4,210원
+항공사업부 330억원 매각 후 원전 해체·에너지 집중 발표 (한국경제) + 원전·우주항공 테마 동반 강세 (와이드데일리)
+
+우리넷 | <span style="color:#16a34a;font-weight:600">+29.93%</span> | 11,200원
+AI 데이터센터발 통신망 투자 회복 기대로 광통신 테마 강세 (핀포인트뉴스) + 양자기술 테마 연동 (텔레그램: 김찰저의 관심과 생각 저장소)</div>
+            </div>
+            <div class="summary-section" id="sec-5">
+                <h2>4️⃣ 주요 하락 종목 (Worst 10)</h2>
+                <div class="ai-content">한울소재과학 | <span style="color:#dc2626;font-weight:600">-18.52%</span> | 1,276원
+소수계좌 매도 집중으로 투자주의종목 지정, 최근 3일 주가변동률 <span style="color:#dc2626;font-weight:600">-20.97%</span> (톱스타뉴스 공시 인용)
+
+플라즈맵 | <span style="color:#dc2626;font-weight:600">-12.25%</span> | 2,650원
+시가총액 미달로 관리종목 지정 (바이오타임즈)
+
+지어소프트 | <span style="color:#dc2626;font-weight:600">-10.38%</span> | 16,410원
+소수계좌 거래집중(매수 유형, 3일 <span style="color:#16a34a;font-weight:600">+16.48%</span>) 투자주의종목 지정 이력 (톱스타뉴스). 당일 급등분 차익 매물 출회 추정
+
+엠젠솔루션 | <span style="color:#dc2626;font-weight:600">-10.00%</span> | 1,242원
+당일 직접 재료 기사 확인 안 됨. 전일 회전율 30% 상회 등 손바뀜 활발 (광주매일신문), 수급 요인 추정
+
+아인스팩씨엔에스 | <span style="color:#dc2626;font-weight:600">-9.56%</span> | 880원
+당일 재료 확인 안 됨. 수급 요인 추정
+
+웰킵스하이텍 | <span style="color:#dc2626;font-weight:600">-8.96%</span> | 1,554원
+당일 재료 확인 안 됨. 수급 요인 추정
+
+젬백스 | <span style="color:#dc2626;font-weight:600">-8.92%</span> | 12,960원
+최근 급등(12/1 29%대 상승) 후 차익 매물 + 공매도 거래 증가율 45.31%로 상위 (톱스타뉴스 공매도 브리핑)
+
+파인디앤씨 | <span style="color:#dc2626;font-weight:600">-8.37%</span> | 2,355원
+50억원 제3자배정 유상증자 결정 (뉴스투데이) + 130억 CB 발행으로 잠재 신주 670만주, 오버행 부담 확대 (딜사이트)
+
+네오오토 | <span style="color:#dc2626;font-weight:600">-8.35%</span> | 10,100원
+당일 재료 확인 안 됨. 수급 요인 추정
+
+중앙첨단소재 | <span style="color:#dc2626;font-weight:600">-8.16%</span> | 3,995원
+당일 재료 확인 안 됨. 수급 요인 추정</div>
+            </div>
+            </div>
+            <div class="summary-section" id="sec-6">
+                <h2>5️⃣ 지수 기여도 Top 5</h2>
+                <div class="ai-content">SK하이닉스 | <span style="color:#16a34a;font-weight:600">+0.7415%</span>p | <span style="color:#16a34a;font-weight:600">+3.56%</span>
+외국인 매수세에 반도체 랠리 지속, &quot;130만 닉스&quot; 부각 (한국경제). HBM 빅테크 전담조직 신설 보도 (톱스타뉴스)
+
+삼성전자 | <span style="color:#16a34a;font-weight:600">+0.7278%</span>p | <span style="color:#16a34a;font-weight:600">+2.81%</span>
+외국인 매수에 20만원 회복 (뉴시스). 넥슨과 신규 게임 생태계 &#x27;플레이커넥트&#x27; 파트너십 공개 (더팩트)
+
+삼성전기 | <span style="color:#16a34a;font-weight:600">+0.1140%</span>p | <span style="color:#16a34a;font-weight:600">+6.53%</span>
+AI 인프라 투자 확대 기대 + KRICS 업종지수 재편에 따른 IT ETF 패시브 매수 수요 기대 (EBN, 이코노빌)
+
+삼성전자우 | <span style="color:#16a34a;font-weight:600">+0.1120%</span>p | <span style="color:#16a34a;font-weight:600">+3.84%</span>
+본주 동반 강세. 장중 기관 순매도 종목에 포함 (텔레그램: AWAKE)
+
+두산에너빌리티 | <span style="color:#16a34a;font-weight:600">+0.0951%</span>p | <span style="color:#16a34a;font-weight:600">+12.32%</span>
+복합발전소 수주·원전 해체 시장 기대 (와이드데일리). 신한울 3·4호기 주기기 제작 현장 점검 보도 (연합뉴스)</div>
+            </div>
+            <div class="summary-section" id="sec-7">
+                <h2>6️⃣ 업종 &amp; 테마</h2>
+                <div class="ai-content">※ KRX 공식 업종별 등락률 데이터 미제공. 테마 동향으로 대체
+
+주도 테마 Top 5 (텔레그램: 타점 읽어주는 여자, AWAKE / 와이드데일리)
+1. 양자암호·양자보안 — 아이씨티케이, 케이씨에스, 엑스게이트, 드림시큐리티
+2. 전력설비·전선 — HD현대일렉트릭(<span style="color:#16a34a;font-weight:600">+20.08%</span>), 효성중공업(<span style="color:#16a34a;font-weight:600">+13.61%</span>), LS ELECTRIC(<span style="color:#16a34a;font-weight:600">+13.38%</span>), 두산에너빌리티
+3. 로봇 — 에이엘로봇, LG씨엔에스, 대성하이텍
+4. 광통신 — 우리넷, 대한광통신, RFHIC
+5. 원자력·우주항공 — 오르비텍, 하나에어로
+
+테마 연결고리: AI 데이터센터 투자 → 전력 인프라(BAAJA 법안, SK증권 산업리포트) → 전선·광통신 → 보안(양자내성암호)으로 수혜 기대가 연쇄 확산되는 구조</div>
+            </div>
+            <div class="summary-section" id="sec-8">
+                <h2>7️⃣ Key News &amp; 공시</h2>
+                <div class="ai-content">- 코스피 3% 급등 5,500선 돌파, 삼성전자 20만원·외국인 귀환 (반도체·시장 전반)
+<a href="https://n.news.naver.com/mnews/article/015/0005361584">https://n.news.naver.com/mnews/article/015/0005361584</a>
+- 美 증시 23시간 거래 시작, 삼성전자-엔비디아 실시간 경쟁 구도 (증권·거래소)
+<a href="https://n.news.naver.com/article/008/0005450383">https://n.news.naver.com/article/008/0005450383</a>
+- 증안펀드 가동 시점 &quot;코스피 4,500 수준 예상&quot; 발언 (시장 수급)
+<a href="https://n.news.naver.com/article/001/0016479182">https://n.news.naver.com/article/001/0016479182</a>
+- 디지털자산기본법 공청회 격론 (가상자산·스테이블코인 관련주)
+<a href="https://n.news.naver.com/article/003/0014362120">https://n.news.naver.com/article/003/0014362120</a>
+- 샘표식품 회사합병결정 기재정정 공시 (샘표·샘표식품)
+<a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000229">https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000229</a>
+- 케이티앤지 자기주식취득결과보고서 (KT&amp;G)
+<a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000288">https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000288</a>
+
+증권사 리포트:
+- SK: 에코플랜트 완전자회사 편입 기대효과, 매수·목표가 800,000원 (SK증권)
+- 한온시스템: ESS/데이터센터 다변화, Buy·목표가 5,100원 (한화투자증권)
+- 한미글로벌: &quot;지금은 매수 적기&quot;, Buy·목표가 31,000원 (한화투자증권)
+- 현대백화점: 불확실성 해소가 중요, Buy·목표가 120,000원 (키움증권)
+- 산업: BAAJA 통과로 미국 전력 인프라 투자 가속화 기대 (SK증권) — 전력기기 테마 강세와 직결
+- 코나아이: 2027년 지역화폐 예산 2.6조원의 의미 (IBK투자증권) — 지역화폐 테마 자극</div>
+            </div>
+            <div class="summary-section" id="sec-9">
+                <h2>8️⃣ 텔레그램 채널 핵심 인사이트</h2>
+                <div class="ai-content">- 시황맨/타자: 코스피 6개월 만의 6거래일 연속 상승. 미 증시는 엔비디아 법무부 소환장 노이즈로 혼조였으나 젠슨 황 GTC 참석 소식에 추가 하락 방어. 청문회 이슈는 지속
+- AWAKE(장중 잠정 기관수급): 순매수 삼성전자·SK하이닉스·LS ELECTRIC·산일전기·일진전기 / 순매도 신영스팩12호·삼양식품·루닛·메타바이오메드·삼성전자우
+- 서화백의 그림놀이: 센티먼트 관망(+35). 양자암호·AI 테마로 자금 집중, Top 키워드 LG전자·엑스게이트·양자내성암호
+- KB자산 인덱스퀀트운용본부: 코스피 영진약품 관리종목 지정·거래정지(주가수준 미달), 코스피200·코스닥150 시장이슈종목 없음
+
+---
+참고: 최근 5일 거래대금, 업종별 등락률, 투자자별 순매수 확정치는 이번 수집 데이터에 포함되지 않아 해당 섹션을 축약 표기했습니다.</div>
+            </div>
+
+        <div class="summary-section" id="comments">
+            <h2>💬 댓글</h2>
+            <div id="cusdis_thread"
+                data-host="https://cusdis.com"
+                data-app-id="373cac9f-0992-4666-aeed-873a86399094"
+                data-page-id="20261203_all"
+                data-page-url="https://inandout-kr.github.io/market-summary/reports/20261203_all.html"
+                data-page-title="[2026.12.03] 전체 시장 마감 써머리"
+            ></div>
+            <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
+        </div>
+            </main>
+            <aside class="toc-side">
+                <div class="toc-inner">
+                    <div class="toc-title">목차</div>
+                    <a href="#sec-0">1️⃣ 지수 현황</a>
+                <a href="#sec-1">2️⃣ 마켓 코멘트</a>
+                <a href="#sec-2">🏛️ 시장별 거래대금 (오늘)</a>
+                <a href="#sec-3">📅 최근 5일 거래대금</a>
+                <a href="#sec-4">3️⃣ 주요 상승 종목 (Top 10)</a>
+                <a href="#sec-5">4️⃣ 주요 하락 종목 (Worst 10)</a>
+                <a href="#sec-6">5️⃣ 지수 기여도 Top 5</a>
+                <a href="#sec-7">6️⃣ 업종 &amp; 테마</a>
+                <a href="#sec-8">7️⃣ Key News &amp; 공시</a>
+                <a href="#sec-9">8️⃣ 텔레그램 채널 핵심 인사이트</a>
+                <a href="#comments">💬 댓글</a>
+                </div>
+            </aside>
+        </div>
+
+        <a class="fab" href="#comments" aria-label="댓글로 이동">💬</a>
+
+        <footer>
+            시장 마감 써머리 봇 &middot; 생성: 2026-12-03 15:53
+        </footer>
+    </div>
+</body>
+</html>
