@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[2026.12.17] 전체 시장 마감 써머리</title>
+    <meta property="og:title" content="[2026.12.17] 전체 시장 마감 써머리">
+    <meta property="og:description" content="KOSPI 5,153.66 (+2.26%) · KOSDAQ 743.46 (+1.49%)">
+    <meta property="og:url" content="https://inandout-kr.github.io/market-summary/reports/20261217_all.html">
+    <meta property="og:type" content="article">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #ffffff;
+            color: #1f2937;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .layout { max-width: 1200px; margin: 0 auto; }
+        header {
+            text-align: center;
+            padding: 20px 0 16px;
+            margin-bottom: 20px;
+        }
+        header h1 { color: #111827; font-size: 1.6rem; letter-spacing: -0.02em; margin-bottom: 8px; }
+        header .timestamp { color: #6b7280; font-size: 0.9rem; }
+        header .timestamp a { color: #2563eb; text-decoration: none; }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .hero-card {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 14px 16px;
+            text-align: center;
+        }
+        .hero-label { color: #6b7280; font-size: 0.82rem; margin-bottom: 4px; }
+        .hero-value { color: #111827; font-size: 1.4rem; font-weight: 700; }
+        .hero-pct { font-size: 0.95rem; font-weight: 600; }
+        .content-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+        .toc-mobile {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 18px;
+        }
+        .toc-mobile summary { cursor: pointer; font-weight: 600; color: #111827; }
+        .toc-mobile a, .toc-side a {
+            display: block;
+            color: #374151;
+            text-decoration: none;
+            font-size: 0.88rem;
+            padding: 5px 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .toc-mobile a:hover, .toc-side a:hover { color: #2563eb; }
+        .toc-side { display: none; }
+        .summary-section {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 18px;
+            scroll-margin-top: 16px;
+        }
+        .summary-section h2 {
+            color: #111827;
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #d1d5db;
+        }
+        .ai-content {
+            font-size: 0.9rem;
+            color: #374151;
+            line-height: 1.8;
+            white-space: pre-line;
+            word-break: break-word;
+        }
+        .ai-content a { color: #2563eb; text-decoration: none; word-break: break-all; }
+        #cusdis_thread iframe { min-height: 700px !important; width: 100%; }
+        .pair-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
+        .fab {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: #111827;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            text-decoration: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+        }
+        footer {
+            text-align: center;
+            padding: 16px 0;
+            color: #6b7280;
+            font-size: 0.85rem;
+            border-top: 1px solid #e5e7eb;
+            margin-top: 8px;
+        }
+        @media (min-width: 1000px) {
+            .content-grid { grid-template-columns: minmax(0, 1fr) 240px; }
+            .toc-mobile { display: none; }
+            .toc-side {
+                display: block;
+            }
+            .toc-side .toc-inner {
+                position: sticky;
+                top: 20px;
+                background: #f9fafb;
+                border: 1px solid #e5e7eb;
+                border-radius: 8px;
+                padding: 14px 16px;
+            }
+            .toc-side .toc-title { font-weight: 600; color: #111827; margin-bottom: 8px; font-size: 0.9rem; }
+            .pair-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
+            #cusdis_thread iframe { min-height: 1100px !important; }
+        }
+    </style>
+</head>
+<body>
+    <div style="max-width:1200px;margin:0 auto;padding:4px 0 0;border-bottom:2px solid #111827"><a href="../index.html" style="display:inline-block;padding:8px 20px;border-radius:8px 8px 0 0;text-decoration:none;font-weight:600;font-size:0.95rem;background:#111827;color:#ffffff;">🇰🇷 국장 써머리</a><a href="../us/index.html" style="display:inline-block;padding:8px 20px;border-radius:8px 8px 0 0;text-decoration:none;font-weight:600;font-size:0.95rem;background:#f3f4f6;color:#374151;border:1px solid #e5e7eb;border-bottom:none;">🇺🇸 미국장 리포트</a></div>
+    <div class="layout">
+        <header>
+            <h1>📊 [2026.12.17] 시장 마감 리포트</h1>
+            <div class="timestamp">시장: ALL &middot; 2026-12-17 15:51 생성 &middot; <a href="../index.html">아카이브</a></div>
+        </header>
+
+        <div class="hero-grid">
+            <div class="hero-card">
+                <div class="hero-label">KOSPI</div>
+                <div class="hero-value">5,153.66</div>
+                <div class="hero-pct" style="color:#16a34a">+2.26%</div>
+            </div>
+            <div class="hero-card">
+                <div class="hero-label">KOSDAQ</div>
+                <div class="hero-value">743.46</div>
+                <div class="hero-pct" style="color:#16a34a">+1.49%</div>
+            </div>
+        </div>
+
+        <details class="toc-mobile">
+            <summary>목차</summary>
+            <div style="margin-top:8px">
+                <a href="#sec-0">1. 지수 현황</a>
+                <a href="#sec-1">2. 주요 상승 종목</a>
+                <a href="#sec-2">3. 지수 기여도 Top</a>
+                <a href="#sec-3">6. 주요 뉴스</a>
+                <a href="#comments">💬 댓글</a>
+            </div>
+        </details>
+
+        <div class="content-grid">
+            <main>
+            <div class="summary-section" id="sec-0">
+                <h2>1. 지수 현황</h2>
+                <div class="ai-content">  KOSPI 5,153.66 ▲+113.97 (<span style="color:#16a34a;font-weight:600">+2.26%</span>)
+  KOSDAQ 743.46 ▲+10.94 (<span style="color:#16a34a;font-weight:600">+1.49%</span>)</div>
+            </div>
+            <div class="summary-section" id="sec-1">
+                <h2>2. 주요 상승 종목</h2>
+                <div class="ai-content">  ▲ 대호특수강우 <span style="color:#16a34a;font-weight:600">+30.00%</span> 3,380원
+  ▲ 뉴온 <span style="color:#16a34a;font-weight:600">+30.00%</span> 1,521원
+  ▲ 삼기 <span style="color:#16a34a;font-weight:600">+29.87%</span> 2,165원
+  ▲ 대호특수강 <span style="color:#16a34a;font-weight:600">+29.83%</span> 2,285원
+  ▲ 자화전자 <span style="color:#16a34a;font-weight:600">+29.83%</span> 21,500원
+  ▲ E8 <span style="color:#16a34a;font-weight:600">+29.83%</span> 2,115원
+  ▲ 크라운해태홀딩스우 <span style="color:#16a34a;font-weight:600">+28.89%</span> 8,210원
+  ▲ 윈스테크넷 <span style="color:#16a34a;font-weight:600">+26.60%</span> 23,700원
+  ▲ 와이즈버즈 <span style="color:#16a34a;font-weight:600">+26.55%</span> 8,770원
+  ▲ 안랩 <span style="color:#16a34a;font-weight:600">+25.71%</span> 308,000원</div>
+            </div>
+            <div class="summary-section" id="sec-2">
+                <h2>3. 지수 기여도 Top</h2>
+                <div class="ai-content">  SK하이닉스 <span style="color:#16a34a;font-weight:600">+0.8353%</span>p
+  삼성전자 <span style="color:#16a34a;font-weight:600">+0.7108%</span>p
+  삼성전자우 <span style="color:#16a34a;font-weight:600">+0.1063%</span>p
+  삼성생명 <span style="color:#16a34a;font-weight:600">+0.0833%</span>p
+  SK스퀘어 <span style="color:#16a34a;font-weight:600">+0.0609%</span>p</div>
+            </div>
+            <div class="summary-section" id="sec-3">
+                <h2>6. 주요 뉴스</h2>
+                <div class="ai-content">  - 증권가, 삼성전자 목표가 40만~60만원 유지…“주주환원 100조 기대”
+  - 마이크론 실적 잘 나오면 삼전닉스도 오른다?…지난 성적표 뜯어보니
+  - 테일러메이드 운명의 날 D-1…F&amp;F &#x27;인수와 실리&#x27; 사이 선택은?  [fn마켓워치]
+  - 정미년 스몰딜 M&amp;A, 무엇에 주목해야할까 [딜레터]
+  - AI거품 우려에 &#x27;피난처&#x27; 된 애플…2위와 시총 격차 &#x27;사상 최대&#x27;
+
+주요 공시
+  [롯데카드] 증권발행실적보고서
+  [삼성자산운용] [기재정정]투자설명서(집합투자증권)(삼성KODEX미국S&amp;P500배당귀족커버드콜증권상장지수투자신탁[주식-파생형](합성)(H))
+  [삼성자산운용] [기재정정]투자설명서(집합투자증권)(삼성KODEX금융고배당TOP10타겟위클리커버드콜증권상장지수투자신탁[주식-파생형])
+  [삼성자산운용] [기재정정]투자설명서(집합투자증권)(삼성배당주장기30증권자투자신탁제1호[채권혼합])
+  [삼성자산운용] [기재정정]투자설명서(집합투자증권)(삼성KODEX미국배당커버드콜S&amp;P액티브증권상장지수투자신탁[주식-파생형])
+
+(* LLM API 오류로 인해 자동 생성된 기본 써머리입니다)</div>
+            </div>
+
+        <div class="summary-section" id="comments">
+            <h2>💬 댓글</h2>
+            <div id="cusdis_thread"
+                data-host="https://cusdis.com"
+                data-app-id="373cac9f-0992-4666-aeed-873a86399094"
+                data-page-id="20261217_all"
+                data-page-url="https://inandout-kr.github.io/market-summary/reports/20261217_all.html"
+                data-page-title="[2026.12.17] 전체 시장 마감 써머리"
+            ></div>
+            <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
+        </div>
+            </main>
+            <aside class="toc-side">
+                <div class="toc-inner">
+                    <div class="toc-title">목차</div>
+                    <a href="#sec-0">1. 지수 현황</a>
+                <a href="#sec-1">2. 주요 상승 종목</a>
+                <a href="#sec-2">3. 지수 기여도 Top</a>
+                <a href="#sec-3">6. 주요 뉴스</a>
+                <a href="#comments">💬 댓글</a>
+                </div>
+            </aside>
+        </div>
+
+        <a class="fab" href="#comments" aria-label="댓글로 이동">💬</a>
+
+        <footer>
+            시장 마감 써머리 봇 &middot; 생성: 2026-12-17 15:51
+        </footer>
+    </div>
+</body>
+</html>
